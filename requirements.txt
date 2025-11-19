@@ -1,0 +1,34 @@
+# Core app
+streamlit
+pandas
+numpy
+requests
+python-dotenv
+duckdb
+pyarrow
+plotly
+huggingface-hub
+tqdm
+
+# Testing
+pytest
+pytest-mock
+
+# Optional: for local LLM backend (SUMMARIZER_BACKEND=local)
+# transformers
+# torch
+
+streamlit
+pandas
+numpy
+requests
+python-dotenv
+duckdb
+pyarrow
+plotly
+huggingface-hub
+tqdm
+
+pytest
+pytest-mock
+
